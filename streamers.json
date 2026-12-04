@@ -1,156 +1,456 @@
 {
-  "top":[
+  "top": [
     {
-      "steamID":"76561199108416371",
-      "name":"DarkSora",
-      "url":"https://www.twitch.tv/darksora_protocute",
-      "photo":"https://static-cdn.jtvnw.net/jtv_user_pictures/809612b2-8556-40be-b5c4-5fc1a9eeaab4-profile_image-70x70.png"
+      "steamID": "76561199108416371",
+      "name": "DarkSora",
+      "url": "https://www.twitch.tv/darksora_protocute",
+      "photo": "https://static-cdn.jtvnw.net/jtv_user_pictures/809612b2-8556-40be-b5c4-5fc1a9eeaab4-profile_image-70x70.png"
     },
     {
-      "steamID":"76561198973991262",
-      "name":"Meatball",
-      "url":"https://www.twitch.tv/meatba",
-      "photo":"https://static-cdn.jtvnw.net/jtv_user_pictures/ec166add-9bef-4679-b62d-e5d3724986b9-profile_image-70x70.png"
+      "steamID": "76561198117412530",
+      "name": "Ninggeez",
+      "url": "http://www.twitch.tv/ninggeez",
+      "photo": "https://static-cdn.jtvnw.net/jtv_user_pictures/59b4660e-cbcc-4fb7-896d-505e6c360b2a-profile_image-70x70.jpeg"
     },
     {
-      "steamID":"76561198117412530",
-      "name":"Ninggeez",
-      "url":"http://www.twitch.tv/ninggeez",
-      "photo":"https://static-cdn.jtvnw.net/jtv_user_pictures/59b4660e-cbcc-4fb7-896d-505e6c360b2a-profile_image-70x70.jpeg"
+      "steamID": "76561199052017790",
+      "name": "Warmheart",
+      "url": "https://www.twitch.tv/warrmheart",
+      "photo": "https://static-cdn.jtvnw.net/jtv_user_pictures/21878324-08b8-491f-aae1-74b1288daffc-profile_image-70x70.png"
     },
     {
-      "steamID":"76561198100765189",
-      "name":"Kuroneko_Girl",
-      "url":"https://www.twitch.tv/kuroneko_girl",
-      "photo":"https://static-cdn.jtvnw.net/jtv_user_pictures/0fb9126c-0a9e-4dd0-a8ea-c666c7f8c9ae-profile_image-70x70.png"
+      "steamID": "76561198099729711",
+      "name": "Gelya",
+      "url": "https://www.twitch.tv/gelius_gelius",
+      "photo": "https://static-cdn.jtvnw.net/jtv_user_pictures/521b769f-e0bc-4a26-bb89-21c907001148-profile_image-70x70.png"
     },
     {
-      "steamID":"76561198026003987",
-      "name":"xabergoliath",
-      "url":"https://www.twitch.tv/xabergoliath",
-      "photo":"https://static-cdn.jtvnw.net/jtv_user_pictures/aa187308-b304-4b99-be55-01055794b730-profile_image-70x70.png"
+      "steamID": "76561198381179638",
+      "name": "MiloDaFox",
+      "url": "https://www.twitch.tv/milodafox",
+      "photo": "https://static-cdn.jtvnw.net/jtv_user_pictures/85f47872-6e82-4f6a-add8-c9a3c5de059a-profile_image-70x70.jpeg"
     },
     {
-      "steamID":"76561199052017790",
-      "name":"Warmheart",
-      "url":"https://www.twitch.tv/warrmheart",
-      "photo":"https://static-cdn.jtvnw.net/jtv_user_pictures/21878324-08b8-491f-aae1-74b1288daffc-profile_image-70x70.png"
+      "steamID": "76561198356244967",
+      "name": "mayers_cofi",
+      "url": "https://www.twitch.tv/mayers_cofi",
+      "photo": "https://static-cdn.jtvnw.net/jtv_user_pictures/c5cb8ffc-adad-4364-95fb-d869459dd7b6-profile_image-70x70.png"
     },
     {
-      "steamID":"76561198381179638",
-      "name":"MiloDaFox",
-      "url":"https://www.twitch.tv/milodafox",
-      "photo":"https://static-cdn.jtvnw.net/jtv_user_pictures/85f47872-6e82-4f6a-add8-c9a3c5de059a-profile_image-70x70.jpeg"
+      "steamID": "76561199418347968",
+      "name": "Dreamgamerkat",
+      "url": "https://www.twitch.tv/dreamgamerkat",
+      "photo": "https://static-cdn.jtvnw.net/jtv_user_pictures/a509c1e0-7612-4d3f-9f67-256237104d2c-profile_image-70x70.png"
     },
     {
-      "steamID":"76561198276723929",
-      "name":"yellowshield50",
-      "url":"https://www.twitch.tv/yellowshield50",
-      "photo":"https://static-cdn.jtvnw.net/jtv_user_pictures/2cf9f20f-4aea-4920-9d37-9a750c706b59-profile_image-70x70.png"
+      "steamID": "76561198187687375",
+      "name": "BabaYaga",
+      "url": "https://www.twitch.tv/bryanxbabayaga",
+      "photo": "https://static-cdn.jtvnw.net/jtv_user_pictures/92d960fe-5766-445b-876b-82055f9779ae-profile_image-70x70.png"
     },
     {
-      "steamID":"76561198117783063",
-      "name":"Cinnatwist",
-      "url":"https://www.twitch.tv/cinnatwist",
-      "photo":"https://static-cdn.jtvnw.net/jtv_user_pictures/fe092738-4261-4b22-aad5-ccf33f69c7ca-profile_image-70x70.png"
+      "steamID": "76561198100765189",
+      "name": "Kuroneko_Girl",
+      "url": "https://www.twitch.tv/kuroneko_girl",
+      "photo": "https://static-cdn.jtvnw.net/jtv_user_pictures/0fb9126c-0a9e-4dd0-a8ea-c666c7f8c9ae-profile_image-70x70.png"
+    },
+    {
+      "steamID": "76561198973991262",
+      "name": "Meatball",
+      "url": "https://www.twitch.tv/meatba",
+      "photo": "https://static-cdn.jtvnw.net/jtv_user_pictures/ec166add-9bef-4679-b62d-e5d3724986b9-profile_image-70x70.png"
     }
   ],
-  "list":[
+  "list": [
     {
-      "steamID":"76561198778188672",
-      "name":"DarlingKatieRose",
-      "url":"https://www.twitch.tv/darlingkatierose",
-      "photo":"https://static-cdn.jtvnw.net/jtv_user_pictures/f3d1e4f3-837d-45f4-8d37-e0dd6b2d528d-profile_image-70x70.png"
+      "steamID": "76561198182840647",
+      "name": "AdriCano13",
+      "url": "https://www.twitch.tv/adricano13",
+      "photo": "https://avatars.steamstatic.com/51cfee658ca02a33ab56006739b9d8f828d4d579_full.jpg"
     },
     {
-      "steamID":"76561199074773239",
-      "name":"FearlessChels",
-      "url":"https://www.twitch.tv/fearlesschels",
-      "photo":"https://static-cdn.jtvnw.net/jtv_user_pictures/a0ed828c-77b3-4f4d-8c2c-d1617b85b867-profile_image-70x70.png"
+      "steamID": "76561198024011621",
+      "name": "Aitoreta",
+      "url": "https://www.twitch.tv/aitoreta",
+      "photo": "https://avatars.cloudflare.steamstatic.com/0388646b693a6f6fe8f540f30afef517029a76db_full.jpg"
     },
     {
-      "steamID":"76561199011216816",
-      "name":"Freyja",
-      "url":"https://www.twitch.tv/freyjas_bite",
-      "photo":"https://static-cdn.jtvnw.net/jtv_user_pictures/43a9123e-8e3f-4c95-a339-3d4760c3fe58-profile_image-70x70.png"
+      "steamID": "76561199101063555",
+      "name": "al0habeachesxo",
+      "url": "https://kick.com/al0habeachesxo",
+      "photo": "https://avatars.akamai.steamstatic.com/d419c4994dd7b9f4c5fb26c0035f3ce546cc7d7d_full.jpg"
     },
     {
-      "steamID":"76561198222003932",
-      "name":"zombieboo92",
-      "url":"https://www.twitch.tv/zombieboo92",
-      "photo":"https://static-cdn.jtvnw.net/jtv_user_pictures/ef7a05f6-640a-4d0f-9c84-bf2bcfb100c6-profile_image-70x70.jpeg"
+      "steamID": "76561199562962680",
+      "name": "aliens6557",
+      "url": "https://www.twitch.tv/aliens6557",
+      "photo": "https://static-cdn.jtvnw.net/jtv_user_pictures/76e1222b-91ae-4293-966d-99bfca0512a9-profile_image-70x70.jpeg"
     },
     {
-      "steamID":"76561199418347968",
-      "name":"Dreamgamerkat",
-      "url":"https://www.twitch.tv/dreamgamerkat",
-      "photo":"https://static-cdn.jtvnw.net/jtv_user_pictures/a509c1e0-7612-4d3f-9f67-256237104d2c-profile_image-70x70.png"
+      "steamID": "76561197994168021",
+      "name": "Anonymwolf82",
+      "url": "https://www.twitch.tv/anonymwolf82",
+      "photo": "https://static-cdn.jtvnw.net/jtv_user_pictures/98ccba44-420d-4abe-94b1-180692453d09-profile_image-70x70.png"
     },
     {
-      "steamID":"76561199574546089",
-      "name":"eat_a_taco",
-      "url":"https://www.twitch.tv/eat_a_taco",
-      "photo":"https://static-cdn.jtvnw.net/jtv_user_pictures/5e97f0af-3d8e-48f2-a569-80dad03933d6-profile_image-70x70.png"
+      "steamID": "76561198171667989",
+      "name": "artemon_27",
+      "url": "https://www.twitch.tv/artemon_27",
+      "photo": "https://static-cdn.jtvnw.net/jtv_user_pictures/a152986f-1388-4d34-967c-1824f294b673-profile_image-70x70.png"
     },
     {
-      "steamID":"76561199562962680",
-      "name":"aliens6557",
-      "url":"https://www.twitch.tv/aliens6557",
-      "photo":"https://static-cdn.jtvnw.net/jtv_user_pictures/76e1222b-91ae-4293-966d-99bfca0512a9-profile_image-70x70.jpeg"
+      "steamID": "76561198966274739",
+      "name": "Bulbolt",
+      "url": "https://www.twitch.tv/bulbolt",
+      "photo": "https://avatars.fastly.steamstatic.com/adb24eb5c6258f907f92ac4c4b50af6f08c6d5ff_full.jpg"
     },
     {
-      "steamID":"76561198099729711",
-      "name":"Gelya",
-      "url":"https://www.twitch.tv/gelius_gelius",
-      "photo":"https://static-cdn.jtvnw.net/jtv_user_pictures/521b769f-e0bc-4a26-bb89-21c907001148-profile_image-70x70.png"
+      "steamID": "76561198117783063",
+      "name": "Cinnatwist",
+      "url": "https://www.twitch.tv/cinnatwist",
+      "photo": "https://static-cdn.jtvnw.net/jtv_user_pictures/fe092738-4261-4b22-aad5-ccf33f69c7ca-profile_image-70x70.png"
     },
     {
-      "steamID":"76561199757252583",
-      "name":"MotherofApathy",
-      "url":"https://www.twitch.tv/motherofapathy",
-      "photo":"https://static-cdn.jtvnw.net/jtv_user_pictures/4bd610cb-b643-44b4-ad48-a5be2dc2368f-profile_image-70x70.png"
+      "steamID": "76561198080462976",
+      "name": "CrashDiet",
+      "url": "https://www.twitch.tv/crashdiet_05",
+      "photo": "https://static-cdn.jtvnw.net/jtv_user_pictures/ef76b9e7-0408-4b99-8c6e-13689ae1b1c9-profile_image-70x70.png"
     },
     {
-      "steamID":"76561199029796398",
-      "name":"Jixxaw",
-      "url":"https://www.twitch.tv/jixxaw",
-      "photo":"https://static-cdn.jtvnw.net/jtv_user_pictures/5715a1a5-b855-4c48-9704-60ec0ea39904-profile_image-70x70.png"
+      "steamID": "76561198778188672",
+      "name": "DarlingKatieRose",
+      "url": "https://www.twitch.tv/darlingkatierose",
+      "photo": "https://static-cdn.jtvnw.net/jtv_user_pictures/f3d1e4f3-837d-45f4-8d37-e0dd6b2d528d-profile_image-70x70.png"
     },
     {
-      "steamID":"76561199663404928",
-      "name":"lowjack_",
-      "url":"https://www.twitch.tv/lowjack_",
-      "photo":"https://static-cdn.jtvnw.net/jtv_user_pictures/c0d97f6e-b68c-4e90-a9db-d2bf97932048-profile_image-70x70.png"
+      "steamID": "76561197997048047",
+      "name": "Davicyyo (dev)",
+      "url": "https://www.twitch.tv/davicyyotv",
+      "photo": "https://static-cdn.jtvnw.net/jtv_user_pictures/faa250ea-e7a0-4fb9-94d3-7ce76f8cd867-profile_image-70x70.png"
     },
     {
-      "steamID":"76561197994168021",
-      "name":"Anonymwolf82",
-      "url":"https://www.twitch.tv/anonymwolf82",
-      "photo":"https://static-cdn.jtvnw.net/jtv_user_pictures/98ccba44-420d-4abe-94b1-180692453d09-profile_image-70x70.png"
+      "steamID": "76561199204387193",
+      "name": "devil_girl1302",
+      "url": "https://www.twitch.tv/devil_girl1302",
+      "photo": "https://static-cdn.jtvnw.net/jtv_user_pictures/b53db8aa-12de-4570-9e66-d5a577e2928c-profile_image-70x70.png"
     },
     {
-      "steamID":"76561198187687375",
-      "name":"BabaYaga",
-      "url":"https://www.twitch.tv/bryanxbabayaga",
-      "photo":"https://static-cdn.jtvnw.net/jtv_user_pictures/92d960fe-5766-445b-876b-82055f9779ae-profile_image-70x70.png"
+      "steamID": "76561199128139064",
+      "name": "dm_darkqueen",
+      "url": "https://www.twitch.tv/dm_darkqueen",
+      "photo": "https://avatars.cloudflare.steamstatic.com/0d03ceeab5d673b969786349eeffa7ea478adf28_full.jpg"
     },
     {
-      "steamID":"76561198356244967",
-      "name":"mayers_cofi",
-      "url":"https://www.twitch.tv/mayers_cofi",
-      "photo":"https://static-cdn.jtvnw.net/jtv_user_pictures/c5cb8ffc-adad-4364-95fb-d869459dd7b6-profile_image-70x70.png"
+      "steamID": "76561199535774808",
+      "name": "DotWonk",
+      "url": "https://www.twitch.tv/dotwonk",
+      "photo": "https://avatars.fastly.steamstatic.com/d089668a87179b08bb1d30359fc70c4f0f525d10_full.jpg"
     },
     {
-      "steamID":"76561198080462976",
-      "name":"CrashDiet",
-      "url":"https://www.twitch.tv/crashdiet_05",
-      "photo":"https://static-cdn.jtvnw.net/jtv_user_pictures/ef76b9e7-0408-4b99-8c6e-13689ae1b1c9-profile_image-70x70.png"
+      "steamID": "76561198040010889",
+      "name": "DragonNephium",
+      "url": "https://www.twitch.tv/dragonnephium",
+      "photo": "https://static-cdn.jtvnw.net/jtv_user_pictures/dbffa680-332f-44ab-9172-948286ee9b1b-profile_image-70x70.png"
     },
     {
-      "steamID":"76561197997048047",
-      "name":"Davicyyo (dev)",
-      "url":"https://www.twitch.tv/davicyyotv",
-      "photo":"https://static-cdn.jtvnw.net/jtv_user_pictures/faa250ea-e7a0-4fb9-94d3-7ce76f8cd867-profile_image-70x70.png"
+      "steamID": "76561199574546089",
+      "name": "eat_a_taco",
+      "url": "https://www.twitch.tv/eat_a_taco",
+      "photo": "https://static-cdn.jtvnw.net/jtv_user_pictures/5e97f0af-3d8e-48f2-a569-80dad03933d6-profile_image-70x70.png"
+    },
+    {
+      "steamID": "76561198120817292",
+      "name": "FaNtMxAces",
+      "url": "https://www.twitch.tv/fantmxaces",
+      "photo": "https://static-cdn.jtvnw.net/jtv_user_pictures/fb89df07-04c0-4a8f-99aa-22024d2997cb-profile_image-70x70.png"
+    },
+    {
+      "steamID": "76561199074773239",
+      "name": "FearlessChels",
+      "url": "https://www.twitch.tv/fearlesschels",
+      "photo": "https://static-cdn.jtvnw.net/jtv_user_pictures/a0ed828c-77b3-4f4d-8c2c-d1617b85b867-profile_image-70x70.png"
+    },
+    {
+      "steamID": "76561199632920432",
+      "name": "fliger_s",
+      "url": "https://www.twitch.tv/fliger_s",
+      "photo": "https://static-cdn.jtvnw.net/jtv_user_pictures/5c7222a2-e927-45a1-8fa9-93142be889ca-profile_image-70x70.png"
+    },
+    {
+      "steamID": "76561199011216816",
+      "name": "Freyja",
+      "url": "https://www.twitch.tv/freyjas_bite",
+      "photo": "https://static-cdn.jtvnw.net/jtv_user_pictures/43a9123e-8e3f-4c95-a339-3d4760c3fe58-profile_image-70x70.png"
+    },
+    {
+      "steamID": "76561198091646120",
+      "name": "GameHauntings",
+      "url": "https://www.twitch.tv/gamehauntings",
+      "photo": "https://avatars.cloudflare.steamstatic.com/25523c04aa68e343389ad3a12f9dbc6ab70733c3_full.jpg"
+    },
+    {
+      "steamID": "76561198414126188",
+      "name": "GizmoTheFerret20",
+      "url": "https://www.twitch.tv/gizmotheferret20",
+      "photo": "https://static-cdn.jtvnw.net/jtv_user_pictures/8c0f8cb1-2718-44bd-953b-28154958f9f8-profile_image-70x70.png"
+    },
+    {
+      "steamID": "76561199019263123",
+      "name": "happyphoenix_",
+      "url": "https://www.twitch.tv/happyphoenix_",
+      "photo": "https://static-cdn.jtvnw.net/jtv_user_pictures/6ff13dac-04e8-4520-8047-d4004d6e458b-profile_image-70x70.png"
+    },
+    {
+      "steamID": "76561198054997391",
+      "name": "Herohayo",
+      "url": "https://www.twitch.tv/herohayo",
+      "photo": "https://static-cdn.jtvnw.net/jtv_user_pictures/568e7fbf-9ca7-4c40-82f7-89b912c44076-profile_image-70x70.png"
+    },
+    {
+      "steamID": "76561198354610294",
+      "name": "Icirtap",
+      "url": "https://www.twitch.tv/icirtap",
+      "photo": "https://static-cdn.jtvnw.net/jtv_user_pictures/3a617643-2e58-4d09-950b-c89a8568f075-profile_image-70x70.png"
+    },
+    {
+      "steamID": "76561198405724341",
+      "name": "InShyk0",
+      "url": "https://www.twitch.tv/inshyk0",
+      "photo": "https://static-cdn.jtvnw.net/jtv_user_pictures/42c150f3-c84a-42e1-8178-5ce455221ea1-profile_image-70x70.png"
+    },
+    {
+      "steamID": "76561199668006154",
+      "name": "JessVorhees",
+      "url": "http://twitch.tv/jessvorhees",
+      "photo": "https://static-cdn.jtvnw.net/jtv_user_pictures/c34caed5-f557-4789-9eb3-0a191bdf3435-profile_image-70x70.png"
+    },
+    {
+      "steamID": "76561199029796398",
+      "name": "Jixxaw",
+      "url": "https://www.twitch.tv/jixxaw",
+      "photo": "https://static-cdn.jtvnw.net/jtv_user_pictures/5715a1a5-b855-4c48-9704-60ec0ea39904-profile_image-70x70.png"
+    },
+    {
+      "steamID": "76561198198407398",
+      "name": "JustSomeDude44",
+      "url": "https://www.twitch.tv/justsomedude44",
+      "photo": "https://avatars.fastly.steamstatic.com/26321b7f91031c001662257728d06d53a9daccd2_full.jpg"
+    },
+    {
+      "steamID": "76561199242350389",
+      "name": "kresti4k",
+      "url": "https://www.tiktok.com/@kresti4k",
+      "photo": "https://static-cdn.jtvnw.net/jtv_user_pictures/ecb2c7c2-398e-461e-a2e0-1560afbe3df8-profile_image-70x70.png"
+    },
+    {
+      "steamID": "76561198125043514",
+      "name": "LarryTheTiger",
+      "url": "https://www.twitch.tv/larrythetiger",
+      "photo": "https://static-cdn.jtvnw.net/jtv_user_pictures/c04b361c-2890-483b-9118-dbcef65dd0a1-profile_image-70x70.png"
+    },
+    {
+      "steamID": "76561197994058750",
+      "name": "Lemon_Squeezy87",
+      "url": "https://www.twitch.tv/lemon_squeezy87",
+      "photo": "https://static-cdn.jtvnw.net/jtv_user_pictures/ed8a0afd-fe77-49da-9645-522d748f2639-profile_image-70x70.png"
+    },
+    {
+      "steamID": "76561199527407178",
+      "name": "lilithpandababy",
+      "url": "https://www.twitch.tv/lilithpandababy",
+      "photo": "https://static-cdn.jtvnw.net/jtv_user_pictures/a259d692-47d7-49d9-ade9-7f7ff71d8fb2-profile_image-70x70.jpeg"
+    },
+    {
+      "steamID": "76561198096634988",
+      "name": "LittleBlackHood",
+      "url": "https://www.twitch.tv/littleblackhood",
+      "photo": "https://avatars.steamstatic.com/bb4da6bed3fc35ec5fcf093a6786616c3d210897_full.jpg"
+    },
+    {
+      "steamID": "76561199663404928",
+      "name": "lowjack_",
+      "url": "https://www.twitch.tv/lowjack_",
+      "photo": "https://static-cdn.jtvnw.net/jtv_user_pictures/c0d97f6e-b68c-4e90-a9db-d2bf97932048-profile_image-70x70.png"
+    },
+    {
+      "steamID": "76561198009534399",
+      "name": "MahulaBrosInc",
+      "url": "https://www.twitch.tv/mahulabrosinc",
+      "photo": "https://static-cdn.jtvnw.net/jtv_user_pictures/mahulabrosinc-profile_image-ec1200da03af164b-70x70.png"
+    },
+    {
+      "steamID": "76561199757252583",
+      "name": "MotherofApathy",
+      "url": "https://www.twitch.tv/motherofapathy",
+      "photo": "https://static-cdn.jtvnw.net/jtv_user_pictures/4bd610cb-b643-44b4-ad48-a5be2dc2368f-profile_image-70x70.png"
+    },
+    {
+      "steamID": "76561199239992764",
+      "name": "Nemesis_TTV_",
+      "url": "https://www.twitch.tv/nemesis_ttv_",
+      "photo": "https://static-cdn.jtvnw.net/jtv_user_pictures/df036533-fbfa-4cff-b861-51227627429e-profile_image-70x70.png"
+    },
+    {
+      "steamID": "76561198140978888",
+      "name": "Noble Vampire",
+      "url": "https://www.twitch.tv/noblevampire",
+      "photo": "https://static-cdn.jtvnw.net/jtv_user_pictures/736ab5d3-2d25-41fa-9f55-1c3edfc96f8f-profile_image-70x70.png"
+    },
+    {
+      "steamID": "76561199196926236",
+      "name": "NocturnalNemz",
+      "url": "https://twitch.tv/nocturnalnemz",
+      "photo": "https://avatars.cloudflare.steamstatic.com/ca24f8a46894e65d026b5e0a40b7d71dd771655c_full.jpg"
+    },
+    {
+      "steamID": "76561198074290413",
+      "name": "Nurman96",
+      "url": "https://www.tiktok.com/@nurman96_",
+      "photo": "https://avatars.akamai.steamstatic.com/000e2a3796bd0b62337e3e2c6d7689b7502a0158_full.jpg"
+    },
+    {
+      "steamID": "76561199148684105",
+      "name": "queenarrow14",
+      "url": "https://www.twitch.tv/queenarrow14",
+      "photo": "https://static-cdn.jtvnw.net/jtv_user_pictures/2f47275e-fc41-4f46-9d8c-a2ceaaaa0861-profile_image-70x70.png"
+    },
+    {
+      "steamID": "76561198025449746",
+      "name": "RansilFTW",
+      "url": "https://www.twitch.tv/ransilftw",
+      "photo": "https://static-cdn.jtvnw.net/jtv_user_pictures/ecd757dd-1399-4a7f-aa61-ce88cde00ec8-profile_image-70x70.png"
+    },
+    {
+      "steamID": "76561199669203406",
+      "name": "rexwa21",
+      "url": "https://www.twitch.tv/rexwa21",
+      "photo": "https://static-cdn.jtvnw.net/jtv_user_pictures/5a7a653b-e34d-4628-bdfd-7ce5abb9c088-profile_image-70x70.png"
+    },
+    {
+      "steamID": "76561199436931751",
+      "name": "Sakura__Qc",
+      "url": "https://www.twitch.tv/sakura__qc",
+      "photo": "https://static-cdn.jtvnw.net/jtv_user_pictures/6699475c-89b3-4d45-9fd8-c99d1a0cb952-profile_image-70x70.png"
+    },
+    {
+      "steamID": "76561198050197774",
+      "name": "Sentishock",
+      "url": "https://www.twitch.tv/sentishock",
+      "photo": "https://avatars.steamstatic.com/511ece306d8b77b0fcfadb1e0dbdd892331690a8_full.jpg"
+    },
+    {
+      "steamID": "76561199247227588",
+      "name": "ShadOwss",
+      "url": "https://www.twitch.tv/shad_owss_",
+      "photo": "https://static-cdn.jtvnw.net/jtv_user_pictures/c4ec018c-9595-47f9-8a9d-edc109f1c5c4-profile_image-70x70.png"
+    },
+    {
+      "steamID": "76561199025120458",
+      "name": "SharkZero",
+      "url": "https://www.youtube.com/@Sharkzerou",
+      "photo": "https://yt3.googleusercontent.com/oG5iNhQhXXi5cOijfrCryxXCbWxoJMeaREQhJ9NBkbhDSniBC1hCESNCRFYEYFS71Vkvr2HgeVI=s160-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "steamID": "76561199643172869",
+      "name": "Slassti",
+      "url": "https://www.twitch.tv/slassti",
+      "photo": "https://avatars.steamstatic.com/30ea93f818a0afae26e72372e749100e983f4c9b_full.jpg"
+    },
+    {
+      "steamID": "76561198317798132",
+      "name": "SoyChiimi",
+      "url": "https://www.twitch.tv/soychiimi",
+      "photo": "https://static-cdn.jtvnw.net/jtv_user_pictures/792ed6a6-1979-4d68-86b4-d66ef6af23d5-profile_image-70x70.png"
+    },
+    {
+      "steamID": "76561198262329471",
+      "name": "SparklezPride",
+      "url": "https://www.twitch.tv/sparklezpride",
+      "photo": "https://static-cdn.jtvnw.net/jtv_user_pictures/632726f3-84cc-49a0-93bb-651c26a4b94c-profile_image-70x70.png"
+    },
+    {
+      "steamID": "76561198079963281",
+      "name": "ssrjazz",
+      "url": "https://www.twitch.tv/ssrjazz",
+      "photo": "https://static-cdn.jtvnw.net/jtv_user_pictures/71f63a8a-9f88-4517-a2f2-e490aa3fafaa-profile_image-70x70.jpg"
+    },
+    {
+      "steamID": "76561198193762397",
+      "name": "SYPHAWYNTERS",
+      "url": "https://www.twitch.tv/syphawynters",
+      "photo": "https://static-cdn.jtvnw.net/jtv_user_pictures/f0861b04-0834-4ef7-814b-4b8582381c7f-profile_image-70x70.png"
+    },
+    {
+      "steamID": "76561198012403177",
+      "name": "TaiyoKuzunoha",
+      "url": "https://www.twitch.tv/taiyokuzunoha",
+      "photo": "https://static-cdn.jtvnw.net/jtv_user_pictures/35056aca-7346-4a26-a13d-874d9c33167c-profile_image-70x70.png"
+    },
+    {
+      "steamID": "76561199228645957",
+      "name": "Totsamiyblyy",
+      "url": "https://www.twitch.tv/totsamiyblyy",
+      "photo": "https://static-cdn.jtvnw.net/jtv_user_pictures/bae0618f-ab24-4c6a-a374-4835dc409227-profile_image-70x70.png"
+    },
+    {
+      "steamID": "76561198376445385",
+      "name": "unkindlynx",
+      "url": "https://www.twitch.tv/unkindlynx",
+      "photo": "https://static-cdn.jtvnw.net/jtv_user_pictures/c37aba87-f6fe-4b6d-b920-d0fba28e75af-profile_image-70x70.png"
+    },
+    {
+      "steamID": "76561199097896043",
+      "name": "UrFavSavage",
+      "url": "https://kick.com/urfavsavage",
+      "photo": "https://pbs.twimg.com/profile_images/1641101768149934085/y8Z8cRhn_400x400.jpg"
+    },
+    {
+      "steamID": "76561198862665849",
+      "name": "Vanyyla_",
+      "url": "https://www.twitch.tv/vanyyla_",
+      "photo": "https://avatars.fastly.steamstatic.com/4fb4d22b34d4804a114ea844ab9698c480a7c827_full.jpg"
+    },
+    {
+      "steamID": "76561198104697018",
+      "name": "WolfOnF1r3",
+      "url": "https://www.twitch.tv/wolfonf1r3",
+      "photo": "https://avatars.cloudflare.steamstatic.com/5e116838041f72965c3f4a4670d46a649e092c6c_full.jpg"
+    },
+    {
+      "steamID": "76561198026003987",
+      "name": "xabergoliath",
+      "url": "https://www.twitch.tv/xabergoliath",
+      "photo": "https://static-cdn.jtvnw.net/jtv_user_pictures/aa187308-b304-4b99-be55-01055794b730-profile_image-70x70.png"
+    },
+    {
+      "steamID": "76561198306682760",
+      "name": "xNeysha",
+      "url": "https://www.twitch.tv/xneysha",
+      "photo": "https://avatars.fastly.steamstatic.com/257c4b0378a683c6843af2d2bb179630171a5874_full.jpg"
+    },
+    {
+      "steamID": "76561198276723929",
+      "name": "yellowshield50",
+      "url": "https://www.twitch.tv/yellowshield50",
+      "photo": "https://static-cdn.jtvnw.net/jtv_user_pictures/2cf9f20f-4aea-4920-9d37-9a750c706b59-profile_image-70x70.png"
+    },
+    {
+      "steamID": "76561198142666555",
+      "name": "Yukino_XIII",
+      "url": "https://www.twitch.tv/yukino_xiii",
+      "photo": "https://static-cdn.jtvnw.net/jtv_user_pictures/517ad5a4-13ba-4cdb-878f-171f7268b43d-profile_image-70x70.png"
+    },
+    {
+      "steamID": "76561198048784457",
+      "name": "zMacu",
+      "url": "https://www.twitch.tv/zmacu",
+      "photo": "https://static-cdn.jtvnw.net/jtv_user_pictures/c76c10f3-e042-4354-9dbc-10acc4f9c11c-profile_image-70x70.png"
+    },
+    {
+      "steamID": "76561198222003932",
+      "name": "zombieboo92",
+      "url": "https://www.twitch.tv/zombieboo92",
+      "photo": "https://static-cdn.jtvnw.net/jtv_user_pictures/ef7a05f6-640a-4d0f-9c84-bf2bcfb100c6-profile_image-70x70.jpeg"
     }
   ]
 }
