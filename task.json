@@ -2,62 +2,39 @@
     {
         "singleplayer": [
             {
+                "map": "carnivalMap",
+                "value": 3
+            }
+        ],
+        "multiplayer": [],
+        "extras": {
+            "random": "cabinMap",
+            "time_trial": {
                 "map": "circusMap",
-                "value": 0
-            },
-            {
-                "map": "houseMap",
-                "value": 1
-            },
-            {
-                "map": "daycareMap",
-                "value": 1
-            },
+                "value": 2
+            }
+        },
+        "career": {
+            "map": "career",
+            "value": 0
+        }
+    },
+    {
+        "singleplayer": [
             {
                 "map": "cabinMap",
-                "value": 1
+                "value": 2
             }
         ],
         "multiplayer": [
             {
-                "map": "daycareMap",
-                "value": 3
-            }
-        ],
-        "extras": {
-            "time_trial": {
                 "map": "toyFactoryMap",
-                "value": 3
-            },
-            "endless": {
-                "map": "daycareMap",
-                "value": 2
-            }
-        },
-        "career": {
-            "map": "career",
-            "value": 1
-        }
-    },
-    {
-        "singleplayer": [
-            {
-                "map": "daycareMap",
-                "value": 1
-            },
-            {
-                "map": "houseMap",
-                "value": 3
-            },
-            {
-                "map": "carnivalMap",
-                "value": 2
+                "value": 0
             }
         ],
-        "multiplayer": [],
         "extras": {
-            "random": "daycareMap",
-            "time_trial": {
+            "random": "cabinMap",
+            "endless": {
                 "map": "cabinMap",
                 "value": 1
             }
@@ -73,75 +50,16 @@
                 "map": "carnivalMap",
                 "value": 2
             },
-            {
-                "map": "daycareMap",
-                "value": 0
-            },
-            {
-                "map": "houseMap",
-                "value": 3
-            }
-        ],
-        "multiplayer": [],
-        "extras": {
-            "random": "circusMap",
-            "time_trial": {
-                "map": "toyFactoryMap",
-                "value": 3
-            }
-        },
-        "career": {
-            "map": "career",
-            "value": 0
-        }
-    },
-    {
-        "singleplayer": [
             {
                 "map": "circusMap",
-                "value": 0
-            },
-            {
-                "map": "carnivalMap",
-                "value": 2
-            }
-        ],
-        "multiplayer": [],
-        "extras": {
-            "time_trial": {
-                "map": "daycareMap",
                 "value": 1
-            },
-            "endless": {
-                "map": "houseMap",
-                "value": 2
-            }
-        },
-        "career": {
-            "map": "career",
-            "value": 0
-        }
-    },
-    {
-        "singleplayer": [
-            {
-                "map": "cabinMap",
-                "value": 0
-            },
-            {
-                "map": "daycareMap",
-                "value": 0
-            },
-            {
-                "map": "houseMap",
-                "value": 3
             }
         ],
         "multiplayer": [],
         "extras": {
-            "random": "daycareMap",
+            "random": "houseMap",
             "time_trial": {
-                "map": "houseMap",
+                "map": "circusMap",
                 "value": 3
             }
         },
@@ -153,30 +71,76 @@
     {
         "singleplayer": [
             {
-                "map": "cabinMap",
-                "value": 3
-            },
-            {
-                "map": "daycareMap",
-                "value": 0
-            },
-            {
                 "map": "carnivalMap",
                 "value": 0
             },
             {
-                "map": "toyFactoryMap",
-                "value": 0
+                "map": "daycareMap",
+                "value": 1
             }
         ],
         "multiplayer": [],
         "extras": {
+            "random": "carnivalMap",
+            "time_trial": {
+                "map": "toyFactoryMap",
+                "value": 1
+            }
+        },
+        "career": {
+            "map": "career",
+            "value": 0
+        }
+    },
+    {
+        "singleplayer": [
+            {
+                "map": "circusMap",
+                "value": 0
+            }
+        ],
+        "multiplayer": [
+            {
+                "map": "toyFactoryMap",
+                "value": 1
+            }
+        ],
+        "extras": {
+            "random": "toyFactoryMap",
             "time_trial": {
                 "map": "carnivalMap",
-                "value": 1
+                "value": 3
+            }
+        },
+        "career": {
+            "map": "career",
+            "value": 1
+        }
+    },
+    {
+        "singleplayer": [
+            {
+                "map": "daycareMap",
+                "value": 2
             },
-            "endless": {
+            {
+                "map": "carnivalMap",
+                "value": 3
+            },
+            {
+                "map": "houseMap",
+                "value": 3
+            },
+            {
                 "map": "toyFactoryMap",
+                "value": 3
+            }
+        ],
+        "multiplayer": [],
+        "extras": {
+            "random": "cabinMap",
+            "time_trial": {
+                "map": "houseMap",
                 "value": 1
             }
         },
@@ -188,32 +152,29 @@
     {
         "singleplayer": [
             {
-                "map": "circusMap",
+                "map": "toyFactoryMap",
                 "value": 1
             },
             {
-                "map": "carnivalMap",
+                "map": "cabinMap",
                 "value": 2
             },
             {
-                "map": "cabinMap",
-                "value": 0
+                "map": "circusMap",
+                "value": 2
             }
         ],
         "multiplayer": [],
         "extras": {
-            "time_trial": {
-                "map": "circusMap",
-                "value": 3
-            },
+            "random": "carnivalMap",
             "endless": {
-                "map": "circusMap",
+                "map": "daycareMap",
                 "value": 3
             }
         },
         "career": {
             "map": "career",
-            "value": 0
+            "value": 1
         }
     }
 ]
